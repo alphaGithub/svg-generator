@@ -1,0 +1,31 @@
+# Images and generated SVG/raw outputs (python infer_hf.py ... --out data/NAME)
+data/
+
+# Default outputs when --out is not given
+/output.svg
+/output.txt
+
+# Python environment (recreate with the uv commands in README.md)
+.venv-svg-hf/
+.venv*/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Model weights: downloaded to ~/.cache/huggingface, never commit them here
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Secrets (e.g. HF_TOKEN)
+.env
+.env.*
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
